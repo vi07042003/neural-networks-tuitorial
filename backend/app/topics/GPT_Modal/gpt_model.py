@@ -140,8 +140,3 @@ if __name__ == "__main__":
         top_k=40,
     )
     print("Generated shape:", generated.shape)
-
-total_params = sum(p.numel() for p in model.parameters())
-trainable_params = sum(p.numel() for p in model.parameters() if p.requires_grad)
-print(f"Total parameters: {total_params:,}")
-print(f"Trainable parameters: {trainable_params:,}")
