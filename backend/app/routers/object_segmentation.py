@@ -11,7 +11,6 @@ router = APIRouter(prefix="/vision", tags=["Object Detection"])
 
 model = YOLO("yolo11n-seg.pt")
 
-
 @router.post("/detect-and-segment")
 async def detect_and_segment(file: UploadFile = File(...)):
     if file.content_type not in {
