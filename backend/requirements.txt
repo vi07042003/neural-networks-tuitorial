@@ -12,3 +12,4 @@ torch
 datasets
 tiktoken
 tokenizer
+peft
